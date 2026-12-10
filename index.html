@@ -4,25 +4,26 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Gourmet Haven | Premium Fine Dining & Gastronomy</title>
-
-    <!-- === Meta Tag For SEO === -->
+    
+    <!-- Meta Tags for SEO -->
     <meta name="description" content="Experience high-end culinary excellence at Gourmet Haven. Explore our luxury menu featuring artisanal wood-fired pizzas, Black Angus burgers, hand-crafted desserts, and signature drinks. Reserve a table today.">
     <meta name="keywords" content="luxury dining, gourmet food, fine dining, restaurant, table booking, artisanal pizza, steakhouse, high-end desserts">
     <meta name="author" content="Gourmet Haven">
-
-    <!-- === Open Graph Meta Tags === -->
+    
+    <!-- Open Graph Meta Tags -->
     <meta property="og:title" content="Gourmet Haven | Premium Fine Dining">
     <meta property="og:description" content="Experience high-end culinary excellence. Reserve your table and explore our custom curated menu.">
     <meta property="og:image" content="images/main_img.png">
     <meta property="og:type" content="website">
-
-    <!-- === FontAwesome Icon CDN === -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
-    <!-- === Css Link === -->
+    
+    <!-- FontAwesome Icon CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <!-- Local CSS Style -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
     <!-- Backdrop Overlay for drawers/modals -->
     <div class="overlay" id="main-overlay"></div>
 
@@ -136,5 +137,861 @@
         </div>
     </section>
 
+    <!-- About Section -->
+    <section class="about section-padding" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <!-- Illustrative Chefs Frame -->
+                <div class="booking-image-wrapper" style="display: block; aspect-ratio: 1; border-radius: var(--radius-lg);">
+                    <img src="images/main_img.png" alt="Dining experience at Gourmet Haven" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+
+                <!-- Text Presentation -->
+                <div class="about-content">
+                    <div class="section-header" style="text-align: left; margin-bottom: 30px;">
+                        <span class="subtitle">Our Culinary Story</span>
+                        <h2 class="title" style="text-align: left;">Crafting Unforgettable Food Memories</h2>
+                    </div>
+                    <h3>Indulge in an atmosphere designed for epicureans.</h3>
+                    <p>
+                        Founded with a simple philosophy—to elevate eating into an artistic experience—Gourmet Haven blends high-end ingredients, meticulous craftsmanship, and exceptional hospitality. 
+                    </p>
+                    <p>
+                        Every recipe in our selection undergoes hundreds of iterations before finding a spot on your table. We work closely with local farms and international foragers to acquire rare herbs, premium cut meats, and organic produce.
+                    </p>
+
+                    <!-- Features Highlights -->
+                    <div class="about-features">
+                        <div class="about-feature-card">
+                            <i class="fa-solid fa-carrot about-feature-icon"></i>
+                            <h4>100% Organic</h4>
+                            <p>Hand-selected organic produce directly from eco-farms.</p>
+                        </div>
+                        <div class="about-feature-card">
+                            <i class="fa-solid fa-utensils about-feature-icon"></i>
+                            <h4>Elite Culinary Team</h4>
+                            <p>Talented master chefs certified in world-renowned academies.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Master Chefs Grid -->
+            <div class="chefs-showcase">
+                <h3 class="chefs-title">Meet Our Culinary Artisans</h3>
+                <div class="chefs-grid">
+                    <!-- Chef 1 -->
+                    <div class="chef-card">
+                        <div class="chef-img-wrapper">
+                            <img src="images/chef1.png" alt="Executive Chef Marcus Vance">
+                            <div class="chef-social-overlay">
+                                <a href="#" class="chef-social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                                <a href="#" class="chef-social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                                <a href="#" class="chef-social-link" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                        <div class="chef-info">
+                            <h4 class="chef-name">Marcus Vance</h4>
+                            <p class="chef-role">Executive Chef</p>
+                        </div>
+                    </div>
+
+                    <!-- Chef 2 -->
+                    <div class="chef-card">
+                        <div class="chef-img-wrapper">
+                            <img src="images/chef2.png" alt="Chef de Cuisine Sofia Lorenzo">
+                            <div class="chef-social-overlay">
+                                <a href="#" class="chef-social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                                <a href="#" class="chef-social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                                <a href="#" class="chef-social-link" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                        <div class="chef-info">
+                            <h4 class="chef-name">Sofia Lorenzo</h4>
+                            <p class="chef-role">Chef de Cuisine</p>
+                        </div>
+                    </div>
+
+                    <!-- Chef 3 -->
+                    <div class="chef-card">
+                        <div class="chef-img-wrapper">
+                            <img src="images/chef3.jpg" alt="Master Pastry Chef Yuki Tanaka">
+                            <div class="chef-social-overlay">
+                                <a href="#" class="chef-social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                                <a href="#" class="chef-social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                                <a href="#" class="chef-social-link" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                        <div class="chef-info">
+                            <h4 class="chef-name">Yuki Tanaka</h4>
+                            <p class="chef-role">Master Pastry Chef</p>
+                        </div>
+                    </div>
+
+                    <!-- Chef 4 -->
+                    <div class="chef-card">
+                        <div class="chef-img-wrapper">
+                            <img src="images/chef4.jpg" alt="Head Sommelier Antoine Dupont">
+                            <div class="chef-social-overlay">
+                                <a href="#" class="chef-social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                                <a href="#" class="chef-social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                                <a href="#" class="chef-social-link" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                        <div class="chef-info">
+                            <h4 class="chef-name">Antoine Dupont</h4>
+                            <p class="chef-role">Head Sommelier</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Menu Section -->
+    <section class="menu section-padding" id="menu">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">Special Curated Selection</span>
+                <h2 class="title">Discover Our Premium Dishes</h2>
+            </div>
+
+            <!-- Category Filters -->
+            <div class="menu-filters">
+                <button class="filter-btn active" data-filter="all">All Specialties</button>
+                <button class="filter-btn" data-filter="mains">Main Courses</button>
+                <button class="filter-btn" data-filter="desserts">Desserts</button>
+                <button class="filter-btn" data-filter="drinks">Beverages</button>
+            </div>
+
+            <!-- Product Cards Grid -->
+            <div class="menu-grid" id="menu-items-grid">
+                
+                <!-- Item 1: Biryani -->
+                <div class="menu-item show" data-category="mains" id="item-biryani">
+                    <div class="menu-item-img-container">
+                        <img src="images/biryani.webp" alt="Royal Saffron Biryani">
+                        <span class="menu-item-badge">Chef's Signature</span>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Royal Saffron Biryani</h3>
+                            <span class="menu-item-price">$28.00</span>
+                        </div>
+                        <p class="menu-item-description">
+                            Kashmiri saffron infused long-grain basmati rice cooked with cardamom and succulent marinated lamb, served with mint raita.
+                        </p>
+                        <div class="menu-item-footer">
+                            <div class="menu-item-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <span>4.9 <span>(142)</span></span>
+                            </div>
+                            <button class="add-to-cart-btn" data-id="1" data-name="Royal Saffron Biryani" data-price="28.00" data-img="images/biryani.webp" aria-label="Add to cart">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 2: Pizza -->
+                <div class="menu-item show" data-category="mains" id="item-pizza">
+                    <div class="menu-item-img-container">
+                        <img src="images/pizza.jpg" alt="Golden Truffle Pizza">
+                        <span class="menu-item-badge">Award Winning</span>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Golden Truffle Pizza</h3>
+                            <span class="menu-item-price">$32.00</span>
+                        </div>
+                        <p class="menu-item-description">
+                            Artisanal sourdough topped with black summer truffles, wild porcini mushrooms, fresh buffalo mozzarella, and organic honey.
+                        </p>
+                        <div class="menu-item-footer">
+                            <div class="menu-item-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <span>4.8 <span>(189)</span></span>
+                            </div>
+                            <button class="add-to-cart-btn" data-id="2" data-name="Golden Truffle Pizza" data-price="32.00" data-img="images/pizza.jpg" aria-label="Add to cart">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 3: Burger -->
+                <div class="menu-item show" data-category="mains" id="item-burger">
+                    <div class="menu-item-img-container">
+                        <img src="images/buger.jpg" alt="Black Angus Burger">
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Black Angus Burger</h3>
+                            <span class="menu-item-price">$24.00</span>
+                        </div>
+                        <p class="menu-item-description">
+                            Prime aged Black Angus beef patty, melted gruyère, caramelized balsamic onions, butter lettuce, and house-smoked truffle aioli.
+                        </p>
+                        <div class="menu-item-footer">
+                            <div class="menu-item-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <span>4.9 <span>(210)</span></span>
+                            </div>
+                            <button class="add-to-cart-btn" data-id="3" data-name="Black Angus Burger" data-price="24.00" data-img="images/buger.jpg" aria-label="Add to cart">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 4: Pasta -->
+                <div class="menu-item show" data-category="mains" id="item-pasta">
+                    <div class="menu-item-img-container">
+                        <img src="images/pasta.jpg" alt="Creamy Cavatappi Pasta">
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Creamy Cavatappi Pasta</h3>
+                            <span class="menu-item-price">$26.00</span>
+                        </div>
+                        <p class="menu-item-description">
+                            Spiral cavatappi tossed in an ultra-velvety four-cheese white wine sauce, garnished with sun-dried cherry tomatoes and basil.
+                        </p>
+                        <div class="menu-item-footer">
+                            <div class="menu-item-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <span>4.7 <span>(98)</span></span>
+                            </div>
+                            <button class="add-to-cart-btn" data-id="4" data-name="Creamy Cavatappi Pasta" data-price="26.00" data-img="images/pasta.jpg" aria-label="Add to cart">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 5: Lasagna -->
+                <div class="menu-item show" data-category="mains" id="item-lasagna">
+                    <div class="menu-item-img-container">
+                        <img src="images/lasagna.webp" alt="Classic Bolognese Lasagna">
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Classic Bolognese Lasagna</h3>
+                            <span class="menu-item-price">$25.00</span>
+                        </div>
+                        <p class="menu-item-description">
+                            Layers of house-made fresh pasta sheets stuffed with slow-simmered beef ragù, bechamel, rich marinara, and dynamic bubbly parmesan.
+                        </p>
+                        <div class="menu-item-footer">
+                            <div class="menu-item-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <span>4.8 <span>(115)</span></span>
+                            </div>
+                            <button class="add-to-cart-btn" data-id="5" data-name="Classic Bolognese Lasagna" data-price="25.00" data-img="images/lasagna.webp" aria-label="Add to cart">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 6: Sandwich -->
+                <div class="menu-item show" data-category="mains" id="item-sandwich">
+                    <div class="menu-item-img-container">
+                        <img src="images/sandwich.jpg" alt="Artisanal Club Sandwich">
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Artisanal Club Sandwich</h3>
+                            <span class="menu-item-price">$19.00</span>
+                        </div>
+                        <p class="menu-item-description">
+                            Smoked hickory turkey, thick-cut bacon, fresh avocado mash, heirloom tomatoes, and butter lettuce inside toasted artisan sourdough.
+                        </p>
+                        <div class="menu-item-footer">
+                            <div class="menu-item-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <span>4.6 <span>(84)</span></span>
+                            </div>
+                            <button class="add-to-cart-btn" data-id="6" data-name="Artisanal Club Sandwich" data-price="19.00" data-img="images/sandwich.jpg" aria-label="Add to cart">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 7: Hot dog -->
+                <div class="menu-item show" data-category="mains" id="item-hotdog">
+                    <div class="menu-item-img-container">
+                        <img src="images/Hot_dog.jpg" alt="Gourmet Jalapeño Hot Dog">
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Gourmet Jalapeño Hot Dog</h3>
+                            <span class="menu-item-price">$17.00</span>
+                        </div>
+                        <p class="menu-item-description">
+                            Premium flame-grilled beef sausage topped with pickled jalapeños, crispy shallots, and spicy honey-mustard inside brioche.
+                        </p>
+                        <div class="menu-item-footer">
+                            <div class="menu-item-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <span>4.5 <span>(72)</span></span>
+                            </div>
+                            <button class="add-to-cart-btn" data-id="7" data-name="Gourmet Jalapeño Hot Dog" data-price="17.00" data-img="images/Hot_dog.jpg" aria-label="Add to cart">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 8: Spanchi Honey Castella -->
+                <div class="menu-item show" data-category="desserts" id="item-spanchi">
+                    <div class="menu-item-img-container">
+                        <img src="images/Spanchi.jpg" alt="Spanchi Honey Castella">
+                        <span class="menu-item-badge">Japanese Classic</span>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Spanchi Honey Castella</h3>
+                            <span class="menu-item-price">$15.00</span>
+                        </div>
+                        <p class="menu-item-description">
+                            Traditional ultra-moist sponge cake infused with organic wildflower nectar, served alongside sweet house clotted cream.
+                        </p>
+                        <div class="menu-item-footer">
+                            <div class="menu-item-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <span>4.8 <span>(64)</span></span>
+                            </div>
+                            <button class="add-to-cart-btn" data-id="8" data-name="Spanchi Honey Castella" data-price="15.00" data-img="images/Spanchi.jpg" aria-label="Add to cart">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 9: Chocolate Cake -->
+                <div class="menu-item show" data-category="desserts" id="item-chocolate-cake">
+                    <div class="menu-item-img-container">
+                        <img src="images/chocolate.jpg" alt="Luxury Dark Chocolate Cake">
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Luxury Dark Chocolate Cake</h3>
+                            <span class="menu-item-price">$16.00</span>
+                        </div>
+                        <p class="menu-item-description">
+                            Multi-layered rich 70% dark chocolate cake, filled with silky dark chocolate ganache, finished with dynamic gold leaf.
+                        </p>
+                        <div class="menu-item-footer">
+                            <div class="menu-item-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <span>4.9 <span>(156)</span></span>
+                            </div>
+                            <button class="add-to-cart-btn" data-id="9" data-name="Luxury Dark Chocolate Cake" data-price="16.00" data-img="images/chocolate.jpg" aria-label="Add to cart">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 10: Vanilla Gelato -->
+                <div class="menu-item show" data-category="desserts" id="item-vanilla-gelato">
+                    <div class="menu-item-img-container">
+                        <img src="images/ice_cream.jpg" alt="Tahitian Vanilla Gelato">
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Tahitian Vanilla Gelato</h3>
+                            <span class="menu-item-price">$12.00</span>
+                        </div>
+                        <p class="menu-item-description">
+                            Handcrafted double-churned gelato made with fresh organic cream and Madagascar vanilla bean, topped with pistachios.
+                        </p>
+                        <div class="menu-item-footer">
+                            <div class="menu-item-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <span>4.7 <span>(104)</span></span>
+                            </div>
+                            <button class="add-to-cart-btn" data-id="10" data-name="Tahitian Vanilla Gelato" data-price="12.00" data-img="images/ice_cream.jpg" aria-label="Add to cart">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 11: Hot Chocolate -->
+                <div class="menu-item show" data-category="drinks" id="item-hot-chocolate">
+                    <div class="menu-item-img-container">
+                        <img src="images/chocolate_Drink.jpg" alt="Velvet Hot Chocolate">
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Velvet Hot Chocolate</h3>
+                            <span class="menu-item-price">$10.00</span>
+                        </div>
+                        <p class="menu-item-description">
+                            Rich warm drinking chocolate melted from dynamic Belgian dark chocolate chips, crowned with toasted fluffy marshmallow cream.
+                        </p>
+                        <div class="menu-item-footer">
+                            <div class="menu-item-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <span>4.9 <span>(178)</span></span>
+                            </div>
+                            <button class="add-to-cart-btn" data-id="11" data-name="Velvet Hot Chocolate" data-price="10.00" data-img="images/chocolate_Drink.jpg" aria-label="Add to cart">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 12: Cold pressed juice -->
+                <div class="menu-item show" data-category="drinks" id="item-cold-juice">
+                    <div class="menu-item-img-container">
+                        <img src="images/juse.jpg" alt="Fresh Cold-Pressed Juice">
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Fresh Cold-Pressed Juice</h3>
+                            <span class="menu-item-price">$9.00</span>
+                        </div>
+                        <p class="menu-item-description">
+                            Vibrant, cold-pressed blend of dynamic organic sweet oranges, raw ginger root, and golden turmeric extract served over ice spheres.
+                        </p>
+                        <div class="menu-item-footer">
+                            <div class="menu-item-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <span>4.8 <span>(55)</span></span>
+                            </div>
+                            <button class="add-to-cart-btn" data-id="12" data-name="Fresh Cold-Pressed Juice" data-price="9.00" data-img="images/juse.jpg" aria-label="Add to cart">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Masonry Gallery Section -->
+    <section class="gallery section-padding" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">Artistic Visuals</span>
+                <h2 class="title">Our Culinary Gallery</h2>
+            </div>
+
+            <!-- Grid Items -->
+            <div class="gallery-grid" id="gallery-container">
+                <!-- Gallery 1 -->
+                <div class="gallery-item" data-index="0">
+                    <img src="images/gallary_1.jpg" alt="Plating the Royal Saffron Biryani">
+                    <div class="gallery-overlay">
+                        <div class="gallery-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                        <span class="gallery-caption">Plating Mastery</span>
+                    </div>
+                </div>
+
+                <!-- Gallery 2 -->
+                <div class="gallery-item" data-index="1">
+                    <img src="images/gallary_2.jpg" alt="Wood-fired Pizza Baking">
+                    <div class="gallery-overlay">
+                        <div class="gallery-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                        <span class="gallery-caption">Woodfire Sourdough</span>
+                    </div>
+                </div>
+
+                <!-- Gallery 3 -->
+                <div class="gallery-item" data-index="2">
+                    <img src="images/gallary_3.jpg" alt="Freshly Churned Vanilla Gelato">
+                    <div class="gallery-overlay">
+                        <div class="gallery-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                        <span class="gallery-caption">Gelato Churning</span>
+                    </div>
+                </div>
+
+                <!-- Gallery 4 -->
+                <div class="gallery-item" data-index="3">
+                    <img src="images/gallary_4.jpg" alt="Crafting the Velvet Hot Chocolate">
+                    <div class="gallery-overlay">
+                        <div class="gallery-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                        <span class="gallery-caption">Velvety Drinks</span>
+                    </div>
+                </div>
+
+                <!-- Gallery 5 -->
+                <div class="gallery-item" data-index="4">
+                    <img src="images/gallary_5.jpg" alt="Behind the Scenes in the Kitchen">
+                    <div class="gallery-overlay">
+                        <div class="gallery-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                        <span class="gallery-caption">Culinary Kitchen</span>
+                    </div>
+                </div>
+
+                <!-- Gallery 6 -->
+                <div class="gallery-item" data-index="5">
+                    <img src="images/gallary_6.jpg" alt="Elegant Table Setup and Decor">
+                    <div class="gallery-overlay">
+                        <div class="gallery-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                        <span class="gallery-caption">Luxury Ambience</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews section-padding" id="reviews">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">Guest Experiences</span>
+                <h2 class="title">What Culinary Connoisseurs Say</h2>
+            </div>
+
+            <!-- Slider Wrapper -->
+            <div class="reviews-carousel-wrapper">
+                
+                <!-- Previous Arrow -->
+                <button class="carousel-btn prev" id="slider-prev-btn" aria-label="Previous Review">
+                    <i class="fa-solid fa-chevron-left"></i>
+                </button>
+
+                <!-- Review Items Slider -->
+                <div style="overflow: hidden; width: 100%;">
+                    <div class="reviews-slider" id="reviews-slider-track">
+                        <!-- Review 1 -->
+                        <div class="review-slide">
+                            <div class="review-card">
+                                <img src="images/review_1.png" alt="Eleanor Sterling avatar" class="review-avatar">
+                                <div class="review-stars">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <p class="review-text">
+                                    "The Golden Truffle Pizza was an absolute masterclass in flavor balance. The atmosphere of Gourmet Haven is unmatched, offering a sense of modern luxury that is rare to find. A flawless dining experience!"
+                                </p>
+                                <h4 class="review-author">Eleanor Sterling</h4>
+                                <span class="review-author-role">Culinary Enthusiast</span>
+                            </div>
+                        </div>
+
+                        <!-- Review 2 -->
+                        <div class="review-slide">
+                            <div class="review-card">
+                                <img src="images/review_2.png" alt="Julian Thorne avatar" class="review-avatar">
+                                <div class="review-stars">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <p class="review-text">
+                                    "As a culinary critic, I am hard to please, but the Black Angus Burger left me completely speechless. The chef's attention to detail is evident in every bite. Truly world-class gastronomy!"
+                                </p>
+                                <h4 class="review-author">Julian Thorne</h4>
+                                <span class="review-author-role">Food Critic, The Daily Bite</span>
+                            </div>
+                        </div>
+
+                        <!-- Review 3 -->
+                        <div class="review-slide">
+                            <div class="review-card">
+                                <img src="images/review_3.png" alt="Clara Montgomery avatar" class="review-avatar">
+                                <div class="review-stars">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <p class="review-text">
+                                    "Everything from the initial warm greeting to the final bite of the Spanchi Honey Castella was perfect. The service is incredibly attentive without being intrusive. Will absolutely return!"
+                                </p>
+                                <h4 class="review-author">Clara Montgomery</h4>
+                                <span class="review-author-role">Regular Patron</span>
+                            </div>
+                        </div>
+
+                        <!-- Review 4 -->
+                        <div class="review-slide">
+                            <div class="review-card">
+                                <img src="images/review_4.png" alt="Damien Vance avatar" class="review-avatar">
+                                <div class="review-stars">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <p class="review-text">
+                                    "The Royal Saffron Biryani has a depth of flavor that is simply breathtaking. Pair it with their cold-pressed juice for a perfectly balanced meal. A true 5-star destination!"
+                                </p>
+                                <h4 class="review-author">Damien Vance</h4>
+                                <span class="review-author-role">Beverage Consultant</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Next Arrow -->
+                <button class="carousel-btn next" id="slider-next-btn" aria-label="Next Review">
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+
+                <!-- Carousel Dot indicators -->
+                <div class="carousel-dots" id="carousel-dots-container">
+                    <span class="carousel-dot active" data-index="0"></span>
+                    <span class="carousel-dot" data-index="1"></span>
+                    <span class="carousel-dot" data-index="2"></span>
+                    <span class="carousel-dot" data-index="3"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Table Booking Section -->
+    <section class="booking-section section-padding" id="booking">
+        <div class="container">
+            <div class="booking-grid">
+                <!-- Visual Left Frame -->
+                <div class="booking-image-wrapper">
+                    <img src="images/order_image.png" alt="Perfect gourmet table booking illustration">
+                </div>
+
+                <!-- Reservation card form -->
+                <div class="booking-card">
+                    <div class="booking-card-header">
+                        <span class="gold-text" style="font-size: 13px; font-weight:600; text-transform:uppercase; letter-spacing: 2px;">Reservations & Online Orders</span>
+                        <h3>Reserve Your Culinary Table</h3>
+                        <p>Enjoy guaranteed seating at our premier tables or order ahead for direct delivery.</p>
+                    </div>
+
+                    <form class="booking-form" id="booking-reservation-form">
+                        <!-- Full Name -->
+                        <div class="form-group">
+                            <label for="booking-name" class="form-label">Full Name</label>
+                            <input type="text" id="booking-name" class="form-input" placeholder="e.g. Eleanor Sterling" required>
+                        </div>
+
+                        <!-- Phone Number -->
+                        <div class="form-group">
+                            <label for="booking-phone" class="form-label">Phone Number</label>
+                            <input type="tel" id="booking-phone" class="form-input" placeholder="e.g. +1 555-0199" required>
+                        </div>
+
+                        <!-- Date -->
+                        <div class="form-group">
+                            <label for="booking-date" class="form-label">Select Date</label>
+                            <input type="date" id="booking-date" class="form-input" required>
+                        </div>
+
+                        <!-- Time -->
+                        <div class="form-group">
+                            <label for="booking-time" class="form-label">Select Time</label>
+                            <select id="booking-time" class="form-input" required>
+                                <option value="" disabled selected>Select dining session</option>
+                                <option value="12:00">12:00 PM (Lunch)</option>
+                                <option value="13:30">01:30 PM (Lunch)</option>
+                                <option value="15:00">03:00 PM (Lunch)</option>
+                                <option value="18:00">06:00 PM (Dinner)</option>
+                                <option value="19:30">07:30 PM (Dinner)</option>
+                                <option value="21:00">09:00 PM (Dinner)</option>
+                            </select>
+                        </div>
+
+                        <!-- Guest count -->
+                        <div class="form-group">
+                            <label for="booking-guests" class="form-label">Number of Guests</label>
+                            <select id="booking-guests" class="form-input" required>
+                                <option value="" disabled selected>Number of people</option>
+                                <option value="1">1 Person</option>
+                                <option value="2">2 People</option>
+                                <option value="3">3 People</option>
+                                <option value="4">4 People</option>
+                                <option value="5">5+ People (Group)</option>
+                            </select>
+                        </div>
+
+                        <!-- Service mode -->
+                        <div class="form-group">
+                            <label for="booking-type" class="form-label">Booking Purpose</label>
+                            <select id="booking-type" class="form-input" required>
+                                <option value="Dine-in" selected>Fine Dine-In</option>
+                                <option value="Delivery">Home Delivery Order</option>
+                                <option value="Takeout">Quick Self-Takeout</option>
+                            </select>
+                        </div>
+
+                        <!-- Special Request notes -->
+                        <div class="form-group form-group-full">
+                            <label for="booking-comments" class="form-label">Special Requests / Allergies</label>
+                            <textarea id="booking-comments" rows="3" class="form-input" style="resize: none;" placeholder="e.g. Allergenic to nuts, outdoor seating preferred, birthday event..."></textarea>
+                        </div>
+
+                        <!-- Form Submit -->
+                        <button type="submit" class="cta-btn form-submit-btn">Confirm Reservation</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dynamic Cart Side Panel -->
+    <div class="cart-drawer" id="shopping-cart-drawer">
+        <div class="cart-drawer-header">
+            <h3 class="cart-drawer-title">
+                <i class="fa-solid fa-shopping-bag"></i>
+                <span>Your Order Cart</span>
+            </h3>
+            <button class="cart-close-btn" id="cart-drawer-close-btn" aria-label="Close cart">
+                <i class="fa-solid fa-times"></i>
+            </button>
+        </div>
+
+        <!-- Ordered Items -->
+        <div class="cart-items-container" id="cart-items-list">
+            <!-- Dynamically populated via JS -->
+            <div class="cart-empty-message">
+                <i class="fa-solid fa-shopping-basket"></i>
+                <p>Your culinary cart is empty.<br>Start adding rich delicacies!</p>
+            </div>
+        </div>
+
+        <!-- Total summary footer -->
+        <div class="cart-drawer-footer">
+            <div class="cart-summary-line">
+                <span>Subtotal</span>
+                <span class="total-price" id="cart-subtotal-price">$0.00</span>
+            </div>
+            <div class="cart-summary-line">
+                <span>Estimated VAT / Fees (10%)</span>
+                <span id="cart-tax-price">$0.00</span>
+            </div>
+            <div class="cart-summary-line total">
+                <span>Total Amount</span>
+                <span class="total-price" id="cart-total-price">$0.00</span>
+            </div>
+            <button class="cta-btn cart-checkout-btn" id="cart-checkout-action-btn">Place Order Now</button>
+        </div>
+    </div>
+
+    <!-- Gallery Lightbox Viewer Overlay -->
+    <div class="lightbox" id="gallery-lightbox-panel">
+        <button class="lightbox-close-btn" id="lightbox-close-trigger" aria-label="Close Lightbox"><i class="fa-solid fa-times"></i></button>
+        
+        <button class="lightbox-control prev" id="lightbox-prev-trigger" aria-label="Previous image"><i class="fa-solid fa-chevron-left"></i></button>
+        
+        <div class="lightbox-content-wrapper">
+            <img src="" alt="" class="lightbox-img" id="lightbox-main-img">
+            <div class="lightbox-caption" id="lightbox-main-caption">Plating Mastery</div>
+        </div>
+
+        <button class="lightbox-control next" id="lightbox-next-trigger" aria-label="Next image"><i class="fa-solid fa-chevron-right"></i></button>
+    </div>
+
+    <!-- Dynamic Success Modal Popup -->
+    <div class="success-modal" id="system-success-modal">
+        <div class="success-icon"><i class="fa-solid fa-check"></i></div>
+        <h3 id="success-modal-heading">Order Placed!</h3>
+        <p id="success-modal-desc">
+            Your gastronomic order has been securely transmitted. A gourmet advisor will contact you shortly to confirm arrangements.
+        </p>
+        <button class="cta-btn success-modal-btn" id="success-modal-close-btn">Exquisite!</button>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Col 1: About Brand -->
+                <div class="footer-col">
+                    <a href="#home" class="footer-logo">
+                        <img src="images/logo.png" alt="Gourmet Haven Logo">
+                        <span>Gourmet Haven</span>
+                    </a>
+                    <p class="footer-desc">
+                        Creating unparalleled dining benchmarks since 2018. Combining ancestral food values with modern scientific techniques to curate culinary masterpieces.
+                    </p>
+                    <div class="footer-socials">
+                        <a href="#" class="footer-social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="footer-social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="footer-social-link" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#" class="footer-social-link" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+                    </div>
+                </div>
+
+                <!-- Col 2: Quick Links -->
+                <div class="footer-col">
+                    <h4 class="footer-title">Explore</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Our Chefs</a></li>
+                        <li><a href="#menu">Premium Menu</a></li>
+                        <li><a href="#gallery">Culinary Gallery</a></li>
+                        <li><a href="#reviews">Guest Reviews</a></li>
+                        <li><a href="#booking">Book a Reservation</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Contact details -->
+                <div class="footer-col">
+                    <h4 class="footer-title">Contact Us</h4>
+                    <div class="footer-info-item">
+                        <i class="fa-solid fa-map-location-dot"></i>
+                        <div class="footer-info-text">
+                            582 Epicurean Avenue,<br>
+                            Gastronomy District, NY 10013
+                        </div>
+                    </div>
+                    <div class="footer-info-item">
+                        <i class="fa-solid fa-phone-volume"></i>
+                        <div class="footer-info-text">
+                            +1 (212) 555-8899<br>
+                            +1 (212) 555-8898
+                        </div>
+                    </div>
+                    <div class="footer-info-item">
+                        <i class="fa-solid fa-envelope-open-text"></i>
+                        <div class="footer-info-text">
+                            reserve@gourmethaven.com<br>
+                            support@gourmethaven.com
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Col 4: Opening Hours / Newsletter -->
+                <div class="footer-col">
+                    <h4 class="footer-title">Gourmet Hours</h4>
+                    <div class="footer-info-item" style="gap:12px;">
+                        <i class="fa-solid fa-clock"></i>
+                        <div class="footer-info-text">
+                            <strong>Monday - Friday:</strong><br>
+                            11:30 AM - 11:00 PM<br><br>
+                            <strong>Saturday - Sunday:</strong><br>
+                            11:30 AM - 12:00 AM (Midnight)
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <p class="copyright">&copy; 2026 Gourmet Haven. Crafted with absolute culinary passion. All Rights Reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Local Application Javascript -->
+    <script src="main.js"></script>
 </body>
 </html>
