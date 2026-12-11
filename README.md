@@ -39,26 +39,6 @@ A luxury fine-dining restaurant website with a live ordering cart, an interactiv
 
 ---
 
-## 📸 Preview
-
-> 📌 Add your screenshots to the `images/` folder and update the paths below.
-
-<div align="center">
-
-| Hero Section | Menu |
-| :---: | :---: |
-| ![Hero](images/screenshot-hero.png) | ![Menu](images/screenshot-menu.png) |
-
-| Cart Drawer | Reservation |
-| :---: | :---: |
-| ![Cart](images/screenshot-cart.png) | ![Booking](images/screenshot-booking.png) |
-
-</div>
-
-🔗 **Live Demo:** `https://your-username.github.io/gourmet-haven/` *(replace with your link)*
-
----
-
 ## ✨ Features
 
 ### 🛒 Smart Shopping Cart
